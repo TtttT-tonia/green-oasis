@@ -1,0 +1,1 @@
+function im(e){var s=(e.dataset.s||'').split('|'),i=+(e.dataset.i||0);if(i<s.length&&s[i]){e.dataset.i=i+1;e.src=s[i]}else{e.remove()}}
